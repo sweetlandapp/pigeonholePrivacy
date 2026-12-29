@@ -1,5 +1,5 @@
 {
-  "targetVersion": 14,
-  "targetVersions": { "play": 14, "huawei": 9, "appstore": 9 },
-  "versionName": "1.5.0"
+  "targetVersion": 15,
+  "targetVersions": { "play": 15, "huawei": 9, "appstore": 9 },
+  "versionName": "1.6.0"
 }
